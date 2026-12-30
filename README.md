@@ -1,6 +1,6 @@
 # Cadence — Offline-First Habit Tracker
 
-[**Live Demo**](https://cadence-habit-tracker-7584.ai.studio) · [Source code](https://github.com/surajkalwane/Cadence)
+[**Live Demo**](https://cadence-habit-tracker-7584.ai.studio) · [Source code](https://github.com/Udaykalwane/Cadence)
 
 Cadence is a personal habit-tracking Progressive Web App for creating routines, recording completions, and reviewing consistency over time. Its current implementation stores habit data in the browser rather than a cloud account.
 
@@ -31,7 +31,7 @@ On a fresh browser, the demo starts with six example habits and generated histor
 Requirements: Node.js compatible with the installed Vite version and npm.
 
 ```bash
-git clone https://github.com/surajkalwane/Cadence.git
+git clone https://github.com/Udaykalwane/Cadence.git
 cd Cadence
 npm install
 npm run dev
@@ -53,4 +53,4 @@ Habit data is stored locally in the browser. Clearing browser site data can remo
 
 ## Project status
 
-This is an independently developed portfolio project. The public demo is hosted through Google AI Studio.
+Built and maintained by Uday Kalwane. The public demo is hosted through Google AI Studio.
